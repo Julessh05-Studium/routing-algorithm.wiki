@@ -1,1 +1,0 @@
-Das ist das Wiki zu unserem C-Projekt "Routenalgorithmus".
