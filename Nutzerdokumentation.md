@@ -18,7 +18,7 @@ Das Programm kann mit den folgenden Flags/Argumenten aufgerufen werden. Die folg
 ## Einfache Routenführung starten
 
 1. Navigieren Sie im Terminal in das Verzeichnis, das die ausführbare Programmdatei enthält.
-2. Starten des Programms: `.\route-algo --map "/path/to/my/map.csv" --start Stuttgart --target Berlin` (der Pfad zur Karte muss absolut sein)
+2. Starten des Programms: `.\routing_algorithm --map "/path/to/my/map.csv" --start Stuttgart --target Berlin` (der Pfad zur Karte muss absolut sein)
 3. Das Programm gibt nun den kürzesten Weg vom Start zum Ziel aus. Eine Ausgabe sieht wie folgt aus:
 
 ```
