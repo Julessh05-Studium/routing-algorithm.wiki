@@ -1,7 +1,7 @@
 # Table of contents
 
 
-- [Home](/Home.md)
-- [Karten Parsing](/Karten-Parsing.md)
-- [Entwickler-Dokumentation](/Entwickler‐Dokumentation.md)
-- [Nutzerdokumentation](/Nutzerdokumentation.md)
+- [Home](https://github.com/Julessh05-Studium/routing-algorithm/wiki)
+- [Karten Parsing](https://github.com/Julessh05-Studium/routing-algorithm/wiki/Karten-Parsing)
+- [Entwickler-Dokumentation](https://github.com/Julessh05-Studium/routing-algorithm/wiki/Karten-Parsing/Entwickler‐Dokumentation.md)
+- [Nutzerdokumentation](Nutzerdokumentation.md)
