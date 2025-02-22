@@ -2,7 +2,7 @@
 
 Die beigelegte Deutschland-Karte ist [hier]() zu finden. Eine Abbildung, die die Verbidnungen darstellt folgt:
 
-![Deutschland Karte](img/germany_map.png)
+![Deutschland Karte](https://github.com/Julessh05-Studium/routing-algorithm/blob/780b8418ab5bb98e44711102e42ddad39af4c9d6/wiki-images/germany_map.png)
 
 > **Bildinformationen**
 > _This image is licensed under the Creative Commons Attribution-Share Alike 3.0 Unported license._
