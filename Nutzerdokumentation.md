@@ -2,7 +2,7 @@
 
 Das Programm berechnet den kürzesten Weg zwischen zwei Punkten. Dafür muss der Nutzer eine Karten-Datei beilegen. Eine Standardkarte von Deutschland (`germany_map.csv`) ist dem Projekt beigelegt und kann [hier](https://github.com/Julessh05-Studium/routing-algorithm/blob/d7af75836c36ca9907f23669830cbc85a6a8c107/germany_map.csv) gefunden werden.
 
-> Mehr Informationen zu der beigelegten Deutschlandkarte können [hier](/Deutschland-Karte.md) gefunden werden.
+> Mehr Informationen zu der beigelegten Deutschlandkarte können [hier](Deutschland-Karte.md) gefunden werden.
 
 ## Programmargumente
 
