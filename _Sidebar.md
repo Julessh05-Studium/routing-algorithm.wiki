@@ -1,7 +1,7 @@
 # Table of contents
 
 
-- [Home](https://github.com/Julessh05-Studium/routing-algorithm/wiki)
-- [Karten Parsing](https://github.com/Julessh05-Studium/routing-algorithm/wiki/Karten-Parsing)
+- [Home](.)
+- [Karten Parsing](Karten-Parsing)
 - [Entwickler-Dokumentation](Entwickler‐Dokumentation)
-- [Nutzerdokumentation](https://github.com/Julessh05-Studium/routing-algorithm/wiki/Nutzerdokumentation)
+- [Nutzerdokumentation](Nutzerdokumentation)
